@@ -1,3 +1,3 @@
 # Image pullspec for Limitador Operator bundle
 # This file is updated automatically by Konflux
-image: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-3-limitador-operator@sha256:fbc526b3e7ff4e45b703f950b656c012878a698ad0c49cd8f8681922d6f1bd7c
+image: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-3-limitador-operator@sha256:ac2ed85a58f3695e89d5b877d38abfde0aef9163a8ee18d0005f6a44d4af57e5
