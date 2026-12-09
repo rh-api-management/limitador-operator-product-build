@@ -36,7 +36,7 @@ metadata:
       ]
     capabilities: Basic Install
     categories: Integration & Delivery
-    containerImage: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-4-limitador-operator@sha256:a45f65d0c4d1a89738b7a6f698b18491081b7475b3e29cf074293e5a87edcc8e
+    containerImage: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-4-limitador-operator@sha256:d6ebc965914c1ebcc7669902e1363551fae2e0f4bf6f70be2cd29207b5649f81
     createdAt: "2026-09-25T11:21:23Z"
     description: The Limitador operator installs and maintains limitador instances
     operators.operatorframework.io/builder: operator-sdk-v1.32.0
@@ -179,7 +179,7 @@ spec:
                     env:
                       - name: RELATED_IMAGE_LIMITADOR
                         value: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-4-limitador@sha256:4f499803ccc1dea8df288e83ecebde4995e517ba1fefd1e967145801d76dfcbe
-                    image: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-4-limitador-operator@sha256:a45f65d0c4d1a89738b7a6f698b18491081b7475b3e29cf074293e5a87edcc8e
+                    image: quay.io/redhat-user-workloads/api-management-tenant/rhcl-1-4-limitador-operator@sha256:d6ebc965914c1ebcc7669902e1363551fae2e0f4bf6f70be2cd29207b5649f81
                     livenessProbe:
                       httpGet:
                         path: /healthz
