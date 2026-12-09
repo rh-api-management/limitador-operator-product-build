@@ -178,7 +178,7 @@ spec:
                       - /manager
                     env:
                       - name: RELATED_IMAGE_LIMITADOR
-                        value: registry.redhat.io/rhcl-1/limitador-rhel9@sha256:4f499803ccc1dea8df288e83ecebde4995e517ba1fefd1e967145801d76dfcbe
+                        value: registry.redhat.io/rhcl-1/limitador-rhel9@sha256:41277983b300514d0644f381bae6751da4c8cad4f337fd688cbda5b43cb58a22
                     image: registry.redhat.io/rhcl-1/limitador-rhel9-operator@sha256:a45f65d0c4d1a89738b7a6f698b18491081b7475b3e29cf074293e5a87edcc8e
                     livenessProbe:
                       httpGet:
@@ -265,6 +265,6 @@ spec:
     name: Red Hat
     url: https://github.com/Kuadrant/limitador-operator
   relatedImages:
-    - image: registry.redhat.io/rhcl-1/limitador-rhel9@sha256:4f499803ccc1dea8df288e83ecebde4995e517ba1fefd1e967145801d76dfcbe
+    - image: registry.redhat.io/rhcl-1/limitador-rhel9@sha256:41277983b300514d0644f381bae6751da4c8cad4f337fd688cbda5b43cb58a22
       name: limitador
   version: 1.4.4
