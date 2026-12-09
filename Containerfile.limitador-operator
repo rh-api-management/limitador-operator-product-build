@@ -29,7 +29,7 @@ COPY limitador-operator/LICENSE /licenses/LICENSE
 RUN CGO_ENABLED=1 GOEXPERIMENT=strictfipsruntime GOOS=linux GOARCH=$(go env GOARCH) go build -a -tags strictfipsruntime -ldflags "${LDFLAGS}$(date -u +'%Y-%m-%dT%H:%M:%SZ')" -o ${BINARY_NAME} main.go
 
 
-FROM registry.redhat.io/ubi9/ubi-minimal:latest
+FROM registry.redhat.io/ubi9/ubi-minimal@sha256:d529488be6796da23a6957df54c1ba7319372de0b1e35f941626998ccdbcfa2b
 
 LABEL version="0.18.5" \
       summary="Enables rate limiting for Gateways and applications in a Gateway API network" \

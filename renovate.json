@@ -1,16 +1,36 @@
 {
-    "extends": [
-        "github>konflux-ci/mintmaker//config/renovate/renovate.json"
-    ],
-    "enabledManagers": [
-        "tekton",
-        "dockerfile",
-        "custom.regex",
-        "rpm-lockfile",
-        "github-actions"
-    ],
-    "automerge": true,
-    "platformAutomerge": false,
-    "recreateWhen": "always",
-    "rebaseWhen": "behind-base-branch"
+  "extends": [
+    "github>konflux-ci/mintmaker//config/renovate/renovate.json"
+  ],
+  "enabledManagers": [
+    "tekton",
+    "dockerfile",
+    "custom.regex",
+    "rpm-lockfile",
+    "github-actions"
+  ],
+  "automerge": true,
+  "platformAutomerge": false,
+  "recreateWhen": "always",
+  "rebaseWhen": "behind-base-branch",
+  "packageRules": [
+    {
+      "description": "Update runtime base image digests",
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "registry.redhat.io/ubi9/ubi-minimal",
+        "registry.redhat.io/ubi9/ubi-minimal-pqc",
+        "registry.redhat.io/ubi9/nginx-126"
+      ],
+      "matchUpdateTypes": [
+        "digest"
+      ],
+      "enabled": true
+    }
+  ]
 }
