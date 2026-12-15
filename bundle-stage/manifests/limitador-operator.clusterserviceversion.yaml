@@ -37,7 +37,7 @@ metadata:
     capabilities: Basic Install
     categories: Integration & Delivery
     containerImage: registry.stage.redhat.io/rhcl-1/limitador-rhel9-operator@sha256:a45f65d0c4d1a89738b7a6f698b18491081b7475b3e29cf074293e5a87edcc8e
-    createdAt: "2026-09-25T11:21:23Z"
+    createdAt: "2026-12-14T10:43:57Z"
     description: The Limitador operator installs and maintains limitador instances
     operators.operatorframework.io/builder: operator-sdk-v1.32.0
     operators.operatorframework.io/project_layout: go.kubebuilder.io/v3
@@ -54,7 +54,7 @@ metadata:
     features.operators.openshift.io/cni: "false"
     features.operators.openshift.io/csi: "false"
     operators.openshift.io/valid-subscription: '["Red Hat Connectivity Link"]'
-  name: limitador-operator.v1.4.4
+  name: limitador-operator.v1.4.5
   namespace: placeholder
   labels:
     operatorframework.io/os.linux: supported
@@ -267,4 +267,4 @@ spec:
   relatedImages:
     - image: registry.stage.redhat.io/rhcl-1/limitador-rhel9@sha256:c9f04fd13d6469e56051f61071ac8c1a6376f36a66c9c460ab9c9933e4e66d54
       name: limitador
-  version: 1.4.4
+  version: 1.4.5
